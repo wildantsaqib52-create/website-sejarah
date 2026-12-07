@@ -78,7 +78,6 @@
             <!-- KARTU VISUAL HERO -->
             <div class="md:col-span-5">
                 <div class="relative bg-white p-3 rounded-2xl shadow-xl border border-stone-200 rotate-1 hover:rotate-0 transition duration-500">
-                    <!-- GANTI SRC GAMBAR DI BAWAH JIKA INGIN PAKAI FOTO SENDIRI -->
                     <img src="https://images.unsplash.com/photo-1555899434-94d1368aa7af?auto=format&fit=crop&w=800&q=80" 
                          alt="Monumen Perjuangan Indonesia" 
                          class="w-full h-72 md:h-80 object-cover rounded-xl">
@@ -96,7 +95,6 @@
         <div class="bg-white rounded-3xl p-8 md:p-10 shadow-sm border border-stone-200/90 relative overflow-hidden">
             <div class="absolute top-0 right-0 w-32 h-32 bg-red-50 rounded-bl-full -z-0"></div>
             <div class="relative z-10 flex flex-col md:flex-row items-center gap-8">
-                <!-- Inisial / Slot Foto -->
                 <div class="w-28 h-28 md:w-32 md:h-32 rounded-2xl bg-gradient-to-br from-red-700 to-red-900 text-white flex flex-col items-center justify-center shadow-lg flex-shrink-0">
                     <span class="text-3xl md:text-4xl font-serif font-bold tracking-wider">WT</span>
                     <span class="text-[10px] uppercase tracking-widest text-red-200 mt-1">XI TME 1</span>
@@ -127,7 +125,6 @@
                 </p>
             </div>
 
-            <!-- Tombol Switch Interaktif -->
             <div class="flex justify-center gap-3 mb-10">
                 <button onclick="switchTab('bilateral')" id="btn-bilateral" class="px-6 py-3 rounded-xl font-bold text-sm transition bg-red-700 text-white shadow-lg">
                     1. Diplomasi Bilateral
@@ -137,7 +134,7 @@
                 </button>
             </div>
 
-            <!-- KONTEN TAB 1: BILATERAL -->
+            <!-- TAB 1: BILATERAL -->
             <div id="tab-bilateral" class="bg-stone-800/80 border border-stone-700 rounded-3xl p-6 md:p-10 grid md:grid-cols-12 gap-8 items-center">
                 <div class="md:col-span-7 space-y-4">
                     <span class="inline-block px-3 py-1 bg-red-900/50 text-red-300 text-xs font-bold rounded-full">Perundingan Langsung RI – Belanda</span>
@@ -161,7 +158,6 @@
                     </div>
                 </div>
                 <div class="md:col-span-5">
-                    <!-- SLOT GAMBAR DIPLOMASI 1 -->
                     <div class="rounded-2xl overflow-hidden border border-stone-700 bg-stone-900">
                         <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=700&q=80" alt="Ilustrasi Perundingan" class="w-full h-64 object-cover opacity-90">
                         <p class="p-3 text-xs text-stone-400 text-center">Ilustrasi perjanjian dan diplomasi kenegaraan</p>
@@ -169,7 +165,7 @@
                 </div>
             </div>
 
-            <!-- KONTEN TAB 2: MULTILATERAL (TERSEMBUNYI DEFAULT) -->
+            <!-- TAB 2: MULTILATERAL -->
             <div id="tab-multilateral" class="hidden bg-stone-800/80 border border-stone-700 rounded-3xl p-6 md:p-10 grid md:grid-cols-12 gap-8 items-center">
                 <div class="md:col-span-7 space-y-4">
                     <span class="inline-block px-3 py-1 bg-amber-900/50 text-amber-300 text-xs font-bold rounded-full">Solidaritas Global & PBB</span>
@@ -193,7 +189,6 @@
                     </div>
                 </div>
                 <div class="md:col-span-5">
-                    <!-- SLOT GAMBAR DIPLOMASI 2 -->
                     <div class="rounded-2xl overflow-hidden border border-stone-700 bg-stone-900">
                         <img src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=700&q=80" alt="Ilustrasi Diplomasi Dunia" class="w-full h-64 object-cover opacity-90">
                         <p class="p-3 text-xs text-stone-400 text-center">Ilustrasi forum internasional dan solidaritas antarbangsa</p>
@@ -211,42 +206,31 @@
         </div>
 
         <div class="grid md:grid-cols-2 gap-6">
-            <!-- Kartu 1 -->
             <div class="bg-white p-6 rounded-2xl border border-stone-200 hover:border-red-600 hover:shadow-md transition group">
                 <span class="text-xs font-extrabold text-red-700 bg-red-50 px-3 py-1 rounded-full">10 November 1945</span>
                 <h3 class="text-xl font-bold text-stone-900 mt-3 group-hover:text-red-700 transition">Pertempuran Surabaya</h3>
                 <p class="text-sm text-stone-600 mt-2 leading-relaxed">Perlawanan heroik rakyat Surabaya menolak ultimatum tentara Inggris pasca-tewasnya Brigjen Mallaby.</p>
             </div>
-
-            <!-- Kartu 2 -->
             <div class="bg-white p-6 rounded-2xl border border-stone-200 hover:border-red-600 hover:shadow-md transition group">
                 <span class="text-xs font-extrabold text-red-700 bg-red-50 px-3 py-1 rounded-full">24 Maret 1946</span>
                 <h3 class="text-xl font-bold text-stone-900 mt-3 group-hover:text-red-700 transition">Bandung Lautan Api</h3>
                 <p class="text-sm text-stone-600 mt-2 leading-relaxed">Rakyat dan TRI membumihanguskan Bandung Selatan agar tidak digunakan sebagai markas militer Sekutu dan NICA.</p>
             </div>
-
-            <!-- Kartu 3 -->
             <div class="bg-white p-6 rounded-2xl border border-stone-200 hover:border-red-600 hover:shadow-md transition group">
                 <span class="text-xs font-extrabold text-red-700 bg-red-50 px-3 py-1 rounded-full">25 Maret 1947</span>
                 <h3 class="text-xl font-bold text-stone-900 mt-3 group-hover:text-red-700 transition">Pengesahan Perjanjian Linggarjati</h3>
                 <p class="text-sm text-stone-600 mt-2 leading-relaxed">Hasil perundingan diplomatik pertama yang mengakui kekuasaan <em>de facto</em> RI atas Jawa, Sumatra, dan Madura.</p>
             </div>
-
-            <!-- Kartu 4 -->
             <div class="bg-white p-6 rounded-2xl border border-stone-200 hover:border-red-600 hover:shadow-md transition group">
                 <span class="text-xs font-extrabold text-red-700 bg-red-50 px-3 py-1 rounded-full">1947 – 1948</span>
                 <h3 class="text-xl font-bold text-stone-900 mt-3 group-hover:text-red-700 transition">Agresi Militer Belanda I & II</h3>
                 <p class="text-sm text-stone-600 mt-2 leading-relaxed">Serangan militer besar-besaran Belanda yang berujung pada pendudukan ibu kota Yogyakarta dan pembentukan PDRI di Sumatra.</p>
             </div>
-
-            <!-- Kartu 5 -->
             <div class="bg-white p-6 rounded-2xl border border-stone-200 hover:border-red-600 hover:shadow-md transition group">
                 <span class="text-xs font-extrabold text-red-700 bg-red-50 px-3 py-1 rounded-full">1 Maret 1949</span>
                 <h3 class="text-xl font-bold text-stone-900 mt-3 group-hover:text-red-700 transition">Serangan Umum 1 Maret</h3>
                 <p class="text-sm text-stone-600 mt-2 leading-relaxed">TNI berhasil menguasai Yogyakarta selama 6 jam untuk membuktikan kepada dunia bahwa Republik Indonesia masih berdiri tegak.</p>
             </div>
-
-            <!-- Kartu 6 -->
             <div class="bg-white p-6 rounded-2xl border border-stone-200 hover:border-red-600 hover:shadow-md transition group">
                 <span class="text-xs font-extrabold text-red-700 bg-red-50 px-3 py-1 rounded-full">27 Desember 1949</span>
                 <h3 class="text-xl font-bold text-stone-900 mt-3 group-hover:text-red-700 transition">Pengakuan Kedaulatan (KMB)</h3>
@@ -255,22 +239,18 @@
         </div>
     </section>
 
-    <!-- 4. REVOLUSI FISIK (STUDI KASUS LENGKAP + GAMBAR) -->
+    <!-- 4. REVOLUSI FISIK + CATATAN "TIDAK HITAM PUTIH" -->
     <section id="revolusi" class="py-20 px-5 bg-red-950 text-white">
         <div class="max-w-5xl mx-auto fade-in">
             <div class="grid md:grid-cols-12 gap-10 items-start">
-                
-                <!-- Kolom Kiri: Gambar & Info Box -->
                 <div class="md:col-span-5 space-y-5">
                     <div class="bg-red-900/40 p-3 rounded-2xl border border-red-800/60">
-                        <!-- GANTI SRC GAMBAR DI BAWAH JIKA PUNYA FOTO PERTEMPURAN SURABAYA / TUGU PAHLAWAN -->
                         <img src="https://uici.ac.id/wp-content/uploads/2024/11/10-november.jpg" 
                              alt="Ilustrasi Sejarah Surabaya" 
                              class="w-full h-64 object-cover rounded-xl">
                         <p class="text-xs text-red-200 mt-2.5 px-1">Visualisasi semangat kepahlawanan Arek-Arek Suroboyo.</p>
                     </div>
 
-                    <!-- Kotak Ringkasan Data -->
                     <div class="bg-red-900/30 border border-red-800/50 rounded-2xl p-5 space-y-3 text-sm">
                         <h4 class="font-bold text-amber-300 uppercase tracking-wider text-xs">Data Kunci Peristiwa</h4>
                         <div class="flex justify-between border-b border-red-800/50 pb-2">
@@ -292,27 +272,34 @@
                     </div>
                 </div>
 
-                <!-- Kolom Kanan: Narasi Detail -->
                 <div class="md:col-span-7 space-y-5">
                     <span class="text-xs font-bold uppercase tracking-widest text-amber-300">Kisah Mendalam Revolusi Fisik</span>
                     <h2 class="text-3xl md:text-4xl font-bold leading-tight">Pertempuran 10 November 1945 di Surabaya</h2>
                     
                     <div class="space-y-4 text-red-100/90 text-sm md:text-base leading-relaxed">
                         <p>
-                            <strong class="text-white">1. Kedatangan Sekutu & NICA:</strong> Pada 25 Oktober 1945, Brigade 49 Divisi India pimpinan Brigadir Jenderal A.W.S. Mallaby mendarat di Surabaya. Awalnya mereka berjanji hanya melucuti tentara Jepang, namun ketegangan memuncak setelah pasukan Belanda (NICA) menyusup untuk mengembalikan kekuasaan kolonial dan membebaskan interniran Belanda secara sepihak.
+                            <strong class="text-white">1. Kedatangan Sekutu & NICA:</strong> Pada 25 Oktober 1945, Brigade 49 Divisi India pimpinan Brigadir Jenderal A.W.S. Mallaby mendarat di Surabaya. Awalnya mereka berjanji hanya melucuti tentara Jepang, namun ketegangan memuncak setelah pasukan Belanda (NICA) menyusup untuk mengembalikan kekuasaan kolonial.
                         </p>
                         <p>
-                            <strong class="text-white">2. Tewasnya Brigjen Mallaby & Ultimatum Inggris:</strong> Bentrokan bersenjata pecah pada 27–30 Oktober 1945 hingga menewaskan Brigjen Mallaby di dekat Jembatan Merah. Penggantinya, Mayor Jenderal Eric Mansergh, mengeluarkan ultimatum pada 9 November 1945 yang memerintahkan seluruh pemimpin dan rakyat Surabaya menyerahkan senjata serta menyerah sebelum pukul 06.00 pagi keesokan harinya.
+                            <strong class="text-white">2. Tewasnya Brigjen Mallaby & Ultimatum Inggris:</strong> Bentrokan bersenjata pecah hingga menewaskan Brigjen Mallaby. Penggantinya, Mayor Jenderal Eric Mansergh, mengeluarkan ultimatum agar rakyat Surabaya menyerahkan senjata.
                         </p>
                         <p>
-                            <strong class="text-white">3. Gelora Pidato Bung Tomo:</strong> Gubernur Suryo bersama pemuda Surabaya tegas menolak ultimatum penghinaan tersebut. Pada pagi 10 November 1945, Inggris membombardir Surabaya dari darat, laut, dan udara. Melalui siaran radio, suara lantang Bung Tomo membakar semangat puluhan ribu pejuang dan santri untuk bertahan dengan pekik <em>"Merdeka atau Mati!"</em>.
+                            <strong class="text-white">3. Gelora Pidato Bung Tomo:</strong> Gubernur Suryo bersama pemuda Surabaya tegas menolak ultimatum tersebut. Melalui siaran radio, suara lantang Bung Tomo membakar semangat pejuang dengan pekik <em>"Merdeka atau Mati!"</em>.
                         </p>
                         <p>
-                            <strong class="text-white">4. Dampak bagi Kedaulatan RI:</strong> Pertempuran sengit berlangsung hampir tiga minggu. Meski ribuan pejuang gugur dan kota Surabaya hancur, perlawanan ini membuka mata dunia internasional—terutama PBB dan Inggris—bahwa rakyat Indonesia benar-benar bersatu dan siap mati demi mempertahankan kemerdekaannya.
+                            <strong class="text-white">4. Dampak bagi Kedaulatan RI:</strong> Pertempuran ini membuka mata dunia internasional bahwa Republik Indonesia masih berdiri tegak dan siap mempertahankan kemerdekaannya.
                         </p>
                     </div>
-                </div>
 
+                    <!-- KOTAK TAMBAHAN: REFLEKSI SEJARAH TIDAK HITAM PUTIH -->
+                    <div class="p-4 bg-red-900/50 border-l-4 border-amber-400 rounded-r-xl text-stone-100 text-sm mt-6">
+                        <span class="font-bold text-amber-300 block mb-1">Refleksi Sejarah: Revolusi Tidak Hitam Putih</span>
+                        <p class="text-xs text-red-200 leading-relaxed">
+                            Masa revolusi kemerdekaan (1945–1949) tidak sesederhana cerita hitam-putih antara pahlawan melawan penjajah semata. Di dalamnya tersimpan dinamika sosial yang kompleks, dilema politik, serta pergulatan batin para pelarung sejarah dalam meraba jalan terbaik demi mempertahankan kedaulatan bangsa.
+                        </p>
+                    </div>
+
+                </div>
             </div>
         </div>
     </section>
@@ -323,9 +310,7 @@
         <p class="mt-1">Upaya Mempertahankan Kemerdekaan Indonesia • 2026</p>
     </footer>
 
-    <!-- JAVASCRIPT INTERAKTIF -->
     <script>
-        // Animasi muncul saat di-scroll
         const observer = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
@@ -335,7 +320,6 @@
         }, { threshold: 0.1 });
         document.querySelectorAll('.fade-in').forEach((el) => observer.observe(el));
 
-        // Fungsi pindah tab Diplomasi
         function switchTab(tabName) {
             const tabBilateral = document.getElementById('tab-bilateral');
             const tabMultilateral = document.getElementById('tab-multilateral');
